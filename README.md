@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Voyagenie — AI Travel Planner (Frontend Prototype)
 
 A high-end, client-ready frontend prototype for an AI travel planning platform. No backend, no auth,
@@ -49,3 +50,7 @@ npm run preview
   updates) but don't persist anything — hook up real endpoints when ready.
 - Images are pulled live from Unsplash/Pravatar URLs for the prototype; replace with owned assets before
   production launch.
+=======
+# Voyagenie-Prototype
+Responsive travel website prototype built with React and Tailwind CSS
+>>>>>>> a956046f048a51ad00030946fc519fc793dec67e
