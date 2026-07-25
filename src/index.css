@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body text-ink-900 bg-cloud-50 antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  ::selection {
+    @apply bg-ocean-500/20 text-ocean-900;
+  }
+  :focus-visible {
+    outline: 2px solid #3A86FF;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply px-6 sm:px-8 lg:px-12;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ocean-gradient text-white font-semibold px-7 py-3.5 shadow-soft hover:shadow-glow hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white text-ocean-800 font-semibold px-7 py-3.5 border border-ocean-100 hover:border-ocean-300 hover:-translate-y-0.5 transition-all duration-300 shadow-card;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full text-ocean-800 font-semibold px-5 py-2.5 hover:bg-ocean-50 transition-all duration-300;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] uppercase text-ocean-700 bg-ocean-50 px-3.5 py-1.5 rounded-full;
+  }
+  .card-surface {
+    @apply bg-white rounded-xl3 border border-ocean-100/70 shadow-card;
+  }
+  .route-dash {
+    stroke-dasharray: 8 10;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Slim custom scrollbar for horizontal galleries */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #CFE7F6;
+  border-radius: 999px;
+}
