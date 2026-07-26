@@ -49,7 +49,8 @@ npm run preview
 - The "Download PDF" button and admin CRUD forms simulate the interaction (loading state / local state
   updates) but don't persist anything — hook up real endpoints when ready.
 - Images are pulled live from Unsplash/Pravatar URLs for the prototype; replace with owned assets before
-  production launch.
+  production launch.'
+- Fork or Clone the Repo / This is the prototypr for tours and travels Company
 =======
 # Voyagenie-Prototype
 Responsive travel website prototype built with React and Tailwind CSS
